@@ -42,6 +42,7 @@ class Structure(unittest.TestCase):
         for query,required in [("Sakura Cosmic Energy Explosion",["energy","particles"]),
                                ("Magical Dimensional Portal",["procedural"]),
                                ("Organic Lightning Transformation",["energy","elements"]),
+                               ("Organic Lightning Transformation, 3 detik 30 fps transparan",["energy","elements"]),
                                ("ledakan partikel",["particles"])]:
             result = lib.search(query)
             for topic in required:
@@ -95,6 +96,7 @@ class Sandbox(unittest.TestCase):
         self.assertFalse((self.root/"production/projects").exists())
         self.assertEqual(len(json.loads(lib.read(self.study/"catalog.json"))),1)
         self.cli("sheet","REF-001")
+        self.assertIn("REF-001",lib.read(self.study/"assets/INDEX.md"))
         self.assertEqual(before,media.digest(img))
         # A manually inspected synthetic sample and technique, in temporary files only.
         (self.study/"videos").mkdir()
@@ -126,8 +128,12 @@ class Sandbox(unittest.TestCase):
             ImageDraw.Draw(im).rectangle((i*5,4,i*5+12,22),fill=(155,160,255,190))
             im.save(p/f"test_{i:03d}.png")
         cmd = ["audit",p,"--size","64x48","--count","3","--fps","24","--alpha"]
-        self.cli(*cmd)
+        self.assertIn('"alpha_touches_edge": []',self.cli(*cmd))
         self.assertTrue((p.parent/"review/renders-proof.jpg").exists())
+        im = Image.new("RGBA",(64,48))
+        im.putpixel((2,47),(255,255,255,200))
+        im.save(p/"test_002.png")
+        self.assertIn('"alpha_touches_edge": [2]',self.cli(*cmd))
         (p/"test_002.png").rename(p/"test_004.png")
         self.cli(*cmd,success=False)
         for i in range(1,4):

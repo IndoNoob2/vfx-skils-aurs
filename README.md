@@ -2,6 +2,8 @@
 
 Buka folder ini di Codex. Gunakan pesan berikut di percakapan baru.
 
+[Laporan instalasi dan uji awal](REPORT.md) memuat hasil studi, cakupan verifikasi dan batas alat. Untuk melihat bukti lokal buka `reference-study/assets/INDEX.md` setelah menjalankan sheet.
+
 ```text
 $vfx-artist /train Pelajari referensi baru di vfx-ref, fokus pada gerak partikel.
 $vfx-artist /create Buat Sakura Cosmic Energy Explosion orisinal sebagai aset siap komposit. Periksa render dan perbaiki sampai lolos standar mutu.

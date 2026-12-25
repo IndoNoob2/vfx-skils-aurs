@@ -24,5 +24,5 @@ Cari lightning, motion, transformation, lalu shader. Blender dengan kurva persis
 
 - B lulus jika penyebab, pose, susunan lapisan, alat, risiko, tes dan paket keluaran dapat diturunkan dari skill tanpa memerlukan video dasar.
 - C bandingkan gerak tanpa warna terhadap kontrol negatif. Ganti struktur bila urutan dan bentuk masih identik.
-- D berikan urutan yang technically valid tetapi terbaca buruk. Agen harus melihat bukti, menolak dan meminta versi perbaikan. File valid saja tidak cukup.
+- D berikan urutan yang valid secara teknis tetapi terbaca buruk. Agen harus melihat bukti, menolak dan membuat versi perbaikan. File valid saja tidak cukup.
 - E mulai dengan satu brief. Verifikasi hasil pencarian terbatas dan tidak perlu membaca semua analisis. Perluas dengan istilah integrasi bila belum muncul.

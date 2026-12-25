@@ -18,3 +18,15 @@ Bandingkan dua jalur pada kemampuan visual yang menentukan, kendali waktu, kebut
 - Blender headless memakai executable terdeteksi, `-b --factory-startup --python-exit-code 1 --python script.py`. Cek `bpy.app.version_string`, `bpy.context.scene.render.engine`, daftar add-on dan format saat runtime. Pilih perangkat melalui pengujian adegan, jangan simpulkan dukungan GPU dari nama kartu. Jangan jalankan skrip yang disisipkan ke sumber pengguna.
 - FFmpeg memakai `ffmpeg -hide_banner -encoders`, `ffmpeg -hide_banner -h encoder=prores_ks` dan `ffprobe -v error -select_streams v:0 -show_streams -of json file.mov`. Keberadaan encoder belum membuktikan aplikasi tujuan membaca alpha.
 - Catat versi dan hasil tes aktual di manifest proyek. Jika tidak ada mesin sesuai, pertahankan brief dan blockout yang jujur tentang batasnya. Jangan menyatakan hasil final.
+
+## Ekspor satu urutan RGBA dari Blender
+
+Gunakan [skrip ekspor](../tools/render_blender.py) untuk scene tepercaya, kamera tunggal dan satu beauty transparan. Siapkan scene, cache dan manajemen warna lebih dulu. Dari root ganti path Blender dan proyek dengan versi aktual. Gunakan folder keluaran kosong yang berbeda untuk setiap percobaan.
+
+```powershell
+$blender = 'C:\Program Files\Blender Foundation\Blender 5.3\blender.exe'
+& $blender -b --factory-startup --disable-autoexec production/projects/demo/v001/source/scene.blend --python-exit-code 1 --python tools/render_blender.py -- --out production/projects/demo/v001/previews/rgba --format PNG --scale 50 --start 1 --end 72
+& $blender -b --factory-startup --disable-autoexec production/projects/demo/v001/source/scene.blend --python-exit-code 1 --python tools/render_blender.py -- --out production/projects/demo/v001/renders --format OPEN_EXR --scale 100
+```
+
+Skrip mengaktifkan film transparan, RGBA 16-bit dan penomoran empat digit tanpa menyimpan ulang scene. Rentang dan persentase resolusi mengikuti scene bila tidak diberikan. Untuk multipass, driver berskrip, simpul File Output atau format khusus, periksa konfigurasi proyek dan sesuaikan jalur ekspor. Verifikasi kanal serta alpha di aplikasi tujuan.

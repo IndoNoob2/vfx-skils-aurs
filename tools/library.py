@@ -159,10 +159,20 @@ def index(write=False):
 
 
 def search(brief):
-    raw = words(brief)
+    raw = {w for w in words(brief) if not w.isdigit()} - {
+        "and","yang","the","efek","dengan","untuk","dan","vfx","dari","pada","sebuah",
+        "detik","buat","buatkan","create","dalam","secara","untuk","di","a","of","an","untukku"
+    }
     tax = json.loads(read(KB/"taxonomy.json"))
     tags = {k for k,a in tax.items() if raw & words(k+" "+a)}
     out = ["Brief — "+brief, "Tag — "+" ".join(sorted(tags))]
+    delivery = tags & {"optimization","render","compositing"}
+    if tags-delivery and delivery:
+        # Keep fps and file-format terms out of the four artistic results.
+        out.append("Cari terpisah untuk integrasi — search '"+" ".join(sorted(delivery))+"'")
+        tags -= delivery
+        for tag in delivery:
+            raw -= words(tag+" "+tax[tag])
     for group in ("general","learned","lessons"):
         candidates=[]
         if group=="lessons":
@@ -181,7 +191,7 @@ def search(brief):
             # Narrow subject tags outrank broad attributes such as motion.
             broad = {"visual","motion","elemental","render","procedural","material"}
             score = 6*len(overlap) + 9*len(overlap-broad) + 3*len(raw & words(title))
-            score += len(raw & words(body) - {"and","yang","the","efek","dengan","untuk","dan","vfx","dari"})
+            score += len(raw & words(body))
             if score:
                 ranked.append((score,f"- {path} · {title}",overlap))
         out+=["",group.upper()]

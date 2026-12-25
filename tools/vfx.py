@@ -7,6 +7,28 @@ import library as lib
 import media
 
 
+def sheet_index():
+    folder = lib.STUDY / "assets"
+    if not folder.exists() or not folder.resolve().is_relative_to(lib.STUDY):
+        return
+    rows = ["# Lembar inspeksi visual", "",
+            "Pilih ikhtisar atau rentang detail. Angka f dimulai dari nol. Satuan waktu dalam detik.",
+            "", "| Sumber | Jendela dan sampel | Ukuran per gambar |", "|---|---|---|"]
+    sources = lib.catalog()
+    for p in sorted(folder.glob("REF-*_*.jpg")):
+        parts = p.stem.split("_")
+        if len(parts)!=4:
+            continue
+        key,window,settings,width = parts
+        if key not in sources or "x" not in settings:
+            continue
+        n,events = settings.split("x",1)
+        label = "Ikhtisar" if window=="0-None" else window.replace("None","akhir")
+        detail = f"{label} · {n} merata · {events} peristiwa"
+        rows.append(f"| {key} | [{detail}]({p.name}) | {width} px |")
+    lib.put(folder/"INDEX.md","\n".join(rows))
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     commands = parser.add_subparsers(dest="command", required=True)
@@ -52,15 +74,17 @@ def main():
                 media.sheet(path,dest,args.n,args.events,args.start,args.end,args.width,args.columns)
             except (ValueError,KeyError,OSError) as exc:
                 failed.append(f"{key} {exc}")
+        sheet_index()
         if failed:
             raise ValueError("\n".join(failed))
     elif args.command=="audit":
         directory = args.directory.resolve(strict=True)
-        if not directory.is_relative_to(lib.PROJECTS.resolve()):
-            raise ValueError("Audit hanya di production/projects")
+        allowed = (lib.PROJECTS,lib.ROOT/".scratch")
+        if not any(directory.is_relative_to(d) for d in allowed):
+            raise ValueError("Audit hanya di production/projects atau .scratch")
         frames,labels = media.audit(directory,args.count,args.size,args.fps,args.first,args.alpha)
         dest = directory.parent/"review"/(directory.name+"-proof.jpg")
-        if dest.is_symlink() or not dest.resolve().is_relative_to(lib.PROJECTS):
+        if dest.is_symlink() or not any(dest.resolve().is_relative_to(d) for d in allowed):
             raise ValueError("Lokasi proof tidak aman")
         media.montage(frames,labels,dest,256,6)
         print("Lihat proof dan urutan pada kecepatan target. Mutu visual belum dinilai.")

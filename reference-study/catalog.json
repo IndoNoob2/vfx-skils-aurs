@@ -1,1 +1,302 @@
-{}
+{
+  "REF-001": {
+    "paths": [
+      "vfx-ref/bulktik.com_itsjustfir3_7703482105992449294.mp4"
+    ],
+    "sha256": "8dcfb859acc65f7b1fff844adeb5171acf460161be85494c126c39c4ffadc4f4",
+    "bytes": 1464121,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "10.053991",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "301"
+    }
+  },
+  "REF-002": {
+    "paths": [
+      "vfx-ref/bulktik.com_klerbuildsai_7721079585474972942.mp4"
+    ],
+    "sha256": "ed57af847e42c0d7bbde0471f31423e746bf577e2f07b4ec7d047131dbef7e22",
+    "bytes": 2104409,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "8.033333",
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt470bg",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "241"
+    }
+  },
+  "REF-003": {
+    "paths": [
+      "vfx-ref/bulktik.com_kxntiqe_7710394591991598368.mp4"
+    ],
+    "sha256": "13b30949eeee140c25775e4280121754fc563c0388fd76559665fe3b6ded6d6e",
+    "bytes": 524173,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "7.966667",
+      "codec_name": "h264",
+      "width": 576,
+      "height": 1024,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "239"
+    }
+  },
+  "REF-004": {
+    "paths": [
+      "vfx-ref/bulktik.com_lemomsfx_7722208349185412374.mp4"
+    ],
+    "sha256": "1a0be46bd5395e1f3d9de77583d50d7b38f6a9837c84e8d8a00b37fe71dd2d1f",
+    "bytes": 1578785,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "10.066667",
+      "codec_name": "h264",
+      "width": 576,
+      "height": 1024,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt470bg",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "302"
+    }
+  },
+  "REF-005": {
+    "paths": [
+      "vfx-ref/bulktik.com_lokio289_7716769743327218974.mp4"
+    ],
+    "sha256": "cb563769a42dc0a6688677979b3d7794a09947d929411cd193da47d249df9e0a",
+    "bytes": 4526006,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "24.768005",
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "743"
+    }
+  },
+  "REF-006": {
+    "paths": [
+      "vfx-ref/bulktik.com_lokio289_7722012199387958558.mp4"
+    ],
+    "sha256": "2d6ff59b3fb3817cb79676d9ea18c891ea09d9b8666164b71e01a3c34b6d52da",
+    "bytes": 3943962,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "28.800000",
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "864"
+    }
+  },
+  "REF-007": {
+    "paths": [
+      "vfx-ref/bulktik.com_lokio289_7722278577382837535.mp4"
+    ],
+    "sha256": "c069f1483bb31237b5ecab7844736b6cdd06a68eafc7bebcf27dde0327d6daf0",
+    "bytes": 1843466,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "26.966667",
+      "codec_name": "h264",
+      "width": 720,
+      "height": 1280,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "809"
+    }
+  },
+  "REF-008": {
+    "paths": [
+      "vfx-ref/bulktik.com_roblox.ai.studio1_7716606658012712194.mp4"
+    ],
+    "sha256": "f29d6524f96e238639e7fba67f6042517d680e7124d36d863850a103ad289860",
+    "bytes": 933671,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "12.400000",
+      "codec_name": "h264",
+      "width": 576,
+      "height": 1024,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "372"
+    }
+  },
+  "REF-009": {
+    "paths": [
+      "vfx-ref/bulktik.com_sailent.sfx_7668274921721711902.mp4"
+    ],
+    "sha256": "3b8aed9bbc25130963f1a5aaf79d654a37d70f41ab1f2b659f658e2b14a1fafb",
+    "bytes": 12585845,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "18.033333",
+      "codec_name": "h264",
+      "width": 1920,
+      "height": 1080,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuvj420p",
+      "color_range": "pc",
+      "color_space": "bt470bg",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "541"
+    }
+  },
+  "REF-010": {
+    "paths": [
+      "vfx-ref/bulktik.com_sailent.sfx_7673102981809671455.mp4"
+    ],
+    "sha256": "3513837e9882a6a8dbfe73d1247f83f4dc3d5fbb52c5c9376d7efd2b02f8abe7",
+    "bytes": 1126347,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "11.133333",
+      "codec_name": "h264",
+      "width": 1280,
+      "height": 720,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt470bg",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "334"
+    }
+  },
+  "REF-011": {
+    "paths": [
+      "vfx-ref/bulktik.com_the.forgotten.uni_7709518775690857750.mp4"
+    ],
+    "sha256": "db748f9eea5eef699b0c1c75a780cb2b16567209b9fff138fc61767f4cf0bd21",
+    "bytes": 1507516,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "19.550998",
+      "codec_name": "h264",
+      "width": 576,
+      "height": 1022,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "24/1",
+      "avg_frame_rate": "24/1",
+      "nb_frames": "469"
+    }
+  },
+  "REF-012": {
+    "paths": [
+      "vfx-ref/bulktik.com_user7310544304474_7603246725897260306.mp4"
+    ],
+    "sha256": "a8226f832b51cc3b5324c7d4f7776a1be6f43d96a9688f7c5bbb2efe4d301e2c",
+    "bytes": 1050109,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "14.300000",
+      "codec_name": "h264",
+      "width": 1024,
+      "height": 576,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "429"
+    }
+  },
+  "REF-013": {
+    "paths": [
+      "vfx-ref/bulktik.com_vexxdev1_7716212855166602535.mp4"
+    ],
+    "sha256": "0032ab26fda6a46b60c81487a81cffc7f92e8cbea005447633a711c80905667f",
+    "bytes": 1567284,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "12.466667",
+      "codec_name": "h264",
+      "width": 576,
+      "height": 1024,
+      "sample_aspect_ratio": "1:1",
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "374"
+    }
+  }
+}

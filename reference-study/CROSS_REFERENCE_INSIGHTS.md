@@ -1,3 +1,17 @@
 # Perbandingan lintas sumber
 
-Belum ada kelompok yang dibandingkan. Gunakan satu pertanyaan visual untuk setiap perbandingan. Pasangkan dua bukti bertanda waktu, tunjukkan kesamaan mekanisme, perbedaan kondisi dan kasus yang akan menggagalkan transfer. Tautkan hasil ke modul yang mengambil keputusan tersebut.
+Gunakan [indeks](REFERENCE_INDEX.md) untuk menelusuri ID dan waktu. Perbandingan berikut berasal dari sampel visual. Nilai keyakinan di modul berlaku untuk pembacaan visual. Implementasi yang diusulkan perlu diuji setiap kali kondisi berubah.
+
+| Keputusan artistik | Bukti pembanding | Pilihan dan batas |
+|---|---|---|
+| Apa yang harus menghilang sebelum puncak? | REF-002 2,30–3,20 mengecilkan pusat. REF-005 21,73–23,00 menghapus bidang sekitar sambil menjaga kuncup. | [Penyempitan](../knowledge/learned/compression.md) bisa terjadi pada lingkungan saja bila objek utama harus terbaca terus. |
+| Apa yang tetap terbaca saat kilas? | REF-004 f51–54 dan REF-008 f32–38 mempertahankan arah. REF-001 f185–195 mengubahnya. REF-011 f132–134 mengunci ujung. | [Kontras saat kontak](../knowledge/learned/contrast.md) harus menyisakan posisi atau sumbu. Untuk perubahan sumbu pertahankan lokasi sentuh. |
+| Seberapa terang batasnya? | REF-006 f50–66 dan REF-013 f65–97 memerlukan garis terang di ruang gelap. REF-009 f99–129 justru menyisakan batas gelap di lingkungan siang. | [Kontur](../knowledge/learned/contour.md) mengikuti nilai lingkungan. Ukur juga tanpa bloom. |
+| Ke mana perhatian berpindah? | REF-009 f401–448 mengalihkan perhatian ke penerima. REF-003 f195–215 menarik koneksi kembali ke sumber. | [Jangkar](../knowledge/learned/anchor.md) terakhir harus sesuai dampak yang diminta. Jangan memaksa satu arah perjalanan. |
+| Bagaimana menjaga volume saat berputar? | REF-007 f663–687 berpindah bidang. REF-012 f282–311 mempertahankan celah di tengah. | [Lintasan lintas bidang](../knowledge/learned/depth.md) paling berguna saat ruang sekitar subjek masih kosong. |
+| Elemen apa yang bertahan? | REF-007 f711–723 menahan kabut, REF-008 1,90–2,87 menahan bekas gelap, REF-006 f191–223 menahan puing. | [Umur jejak](../knowledge/learned/residue.md) mengikuti bahan penerima. Cek apakah bekas gelap bisa dikompositkan. |
+| Apa yang menyatukan perubahan wujud? | REF-005 f690–728 mempertahankan lengkung kelopak. REF-010 f90–114 memperbanyak sudut pada pecahan kecil. | [Hubungan bahan dan pecahan](../knowledge/learned/change.md) masih interpretasi terbatas. Uji A/B melawan bentuk generik. |
+
+## Batas cakupan
+
+REF-004 berisi dua panel perbandingan. REF-005–007 menggunakan tata presentasi serupa dengan efek berbeda. REF-008–010 serta REF-013 mengandung demonstrasi berulang. REF-009 dan REF-011 memuat beberapa adegan berbeda. Pengulangan dan sudut lain tidak menambah jumlah sumber mandiri. Kesamaan kosmik REF-002, REF-006 dan REF-013 tidak membuktikan proyek yang sama. Tidak ada bukti pasti mengenai emitter, akurasi simulasi, format alpha, proses penyuntingan atau plugin asli.

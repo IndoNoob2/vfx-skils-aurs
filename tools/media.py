@@ -148,6 +148,7 @@ def audit(directory, count, size, fps, first, alpha):
         raise ValueError("Periksa jumlah, padding, urutan atau gap PNG")
     indices = {round(i*(count-1)/min(11,count-1)) for i in range(min(12,count))} if count>1 else {0}
     frames, labels, changes, prev = [],[],[],None
+    edge, blank = [], []
     low, high = 255,0
     for i,p in enumerate(files):
         with Image.open(p) as im:
@@ -155,7 +156,13 @@ def audit(directory, count, size, fps, first, alpha):
             if im.size != expected or (alpha and "A" not in im.getbands()):
                 raise ValueError(f"Dimensi atau kanal salah {p.name} {im.size} {im.mode}")
             rgba = im.convert("RGBA")
-            a,b = rgba.getchannel("A").getextrema()
+            matte = rgba.getchannel("A")
+            a,b = matte.getextrema()
+            bounds = matte.getbbox()
+            if not bounds:
+                blank.append(first+i)
+            elif 0 in bounds[:2] or bounds[2]==im.width or bounds[3]==im.height:
+                edge.append(first+i)
             low,high = min(low,a),max(high,b)
             small = rgba.convert("RGBa").resize((64,64)).convert("RGBA")
             # Display proxy over black for temporal triage.
@@ -177,6 +184,7 @@ def audit(directory, count, size, fps, first, alpha):
     if alpha and (low==255 or high==0):
         raise ValueError("Seluruh urutan opak atau kosong")
     print(json.dumps(dict(frames=count, size=size, fps_declared=fps, alpha_range=[low,high],
+                          alpha_touches_edge=edge[:24] if alpha else None, blank_alpha=blank[:24],
                           largest_deltas=sorted(changes,reverse=True)[:6],
                           static_proxy_frames=[i for d,i in changes if d==0][:16])))
     return frames,labels
