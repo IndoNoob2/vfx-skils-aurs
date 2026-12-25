@@ -1,0 +1,11 @@
+/vfx-ref/
+/reference-study/assets/
+/.scratch/
+__pycache__/
+*.pyc
+*.blend[0-9]*
+/production/projects/*/*/cache/
+/production/projects/*/*/renders/
+/production/projects/*/*/previews/
+/production/projects/*/*/assets/
+/production/projects/*/*/passes/

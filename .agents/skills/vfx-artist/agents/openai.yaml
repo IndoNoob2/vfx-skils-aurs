@@ -1,0 +1,4 @@
+interface:
+  display_name: "VFX Artist"
+  short_description: "Pelajari referensi dan produksi efek visual orisinal"
+  default_prompt: "Gunakan $vfx-artist /create untuk membuat dan memeriksa efek visual dari brief saya."
