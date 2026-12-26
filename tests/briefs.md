@@ -1,6 +1,6 @@
 # Uji keputusan artistik B–E
 
-Simulasi instruksi tanpa render. Angka adalah rancangan uji yang dapat disesuaikan. Jalankan /create tanpa --project untuk melihat kandidat, lalu search untuk mempersempit masalah teknis. Gunakan kartu baru hanya bila relevan.
+Simulasi instruksi tanpa render. Angka adalah rancangan uji yang dapat disesuaikan. Jalankan /create-aurs tanpa --project untuk melihat kandidat, lalu search untuk mempersempit masalah teknis. Gunakan kartu baru hanya bila relevan.
 
 ## Sakura Cosmic Energy Explosion
 

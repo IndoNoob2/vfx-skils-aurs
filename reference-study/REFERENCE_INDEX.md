@@ -17,3 +17,4 @@ Satu ID per isi unik. Metadata dan lokasi historis ada di [katalog](catalog.json
 | [REF-011](videos/REF-011.md) | bulktik.com_the.forgotten.uni_7709518775690857750.mp4 | sampled | portal magic cosmic energy compositing motion particle |
 | [REF-012](videos/REF-012.md) | bulktik.com_user7310544304474_7603246725897260306.mp4 | sampled | trail motion particle energy transformation lighting |
 | [REF-013](videos/REF-013.md) | bulktik.com_vexxdev1_7716212855166602535.mp4 | sampled | magic portal cosmic energy trail explosion lighting |
+| [REF-014](videos/REF-014.md) | new-train-01.mp4 | sampled | portal cosmic energy lightning distortion motion trail explosion particle smoke dissipation compositing |

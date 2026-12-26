@@ -11,6 +11,9 @@ Gunakan [indeks](REFERENCE_INDEX.md) untuk menelusuri ID dan waktu. Perbandingan
 | Bagaimana menjaga volume saat berputar? | REF-007 f663–687 berpindah bidang. REF-012 f282–311 mempertahankan celah di tengah. | [Lintasan lintas bidang](../knowledge/learned/depth.md) paling berguna saat ruang sekitar subjek masih kosong. |
 | Elemen apa yang bertahan? | REF-007 f711–723 menahan kabut, REF-008 1,90–2,87 menahan bekas gelap, REF-006 f191–223 menahan puing. | [Umur jejak](../knowledge/learned/residue.md) mengikuti bahan penerima. Cek apakah bekas gelap bisa dikompositkan. |
 | Apa yang menyatukan perubahan wujud? | REF-005 f690–728 mempertahankan lengkung kelopak. REF-010 f90–114 memperbanyak sudut pada pecahan kecil. | [Hubungan bahan dan pecahan](../knowledge/learned/change.md) masih interpretasi terbatas. Uji A/B melawan bentuk generik. |
+| Bagaimana mengisyaratkan pelepasan? | REF-002 f69–87 mengecilkan sumber. [REF-014](videos/REF-014.md) f314–392 memperpendek jeda kelompok terang pada ujung yang bergerak. | Pilih [jeda denyut](../knowledge/learned/cadence.md) ketika bentuk objek perlu tetap terbaca. Untuk satu puncak tanpa pengulangan, uji penyempitan. |
+| Apa yang menandai berakhirnya akses? | REF-003 f195–215 menarik sambungan ke atas. REF-014 f573–588 menutup isi ke garis awal saat puing masih tampak. | Pertahankan simpul bila arah putus penting. Gunakan [garis pembuka](../knowledge/learned/aperture.md) bila lokasi yang menutup harus dikenali kembali. |
+| Kapan kerusakan lantai terbaca? | REF-013 f107–138 memindahkan fokus dari langit ke tanah. REF-014 f413–423 menahan retakan sebelum puing naik. | Setelah perhatian tiba di tanah, beri waktu untuk membaca [titik kontak](../knowledge/learned/contrast.md) sebelum tertutup pecahan. |
 
 ## Batas cakupan
 

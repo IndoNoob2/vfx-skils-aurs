@@ -1,0 +1,6 @@
+{
+  "name": "vfx-artist-aurs",
+  "version": "1.1.1",
+  "description": "Plugin Codex untuk mempelajari referensi visual dengan /train-aurs dan memproduksi VFX orisinal dengan /create-aurs.",
+  "skills": "./skills"
+}

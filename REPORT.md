@@ -4,13 +4,13 @@
 
 ## Hasil
 
-Skill lokal [vfx-artist](.agents/skills/vfx-artist/SKILL.md) aktif pada cakupan repo. [AGENTS.md](AGENTS.md) menghubungkan permintaan percakapan dengan dua alur. Satu agen bisa menangani arahan visual, pelaksanaan teknis dan penilaian mutu secara berurutan. Instalasi 1.0.0 disimpan lebih dahulu di Git lokal pada 145a426. Pengguna menyetujui /train sebagai operasi terpisah. Semua kegiatan berfokus pada gambar.
+Skill lokal [vfx-artist](skills/vfx-artist/SKILL.md) aktif pada cakupan repo. [AGENTS.md](AGENTS.md) menghubungkan permintaan percakapan dengan dua alur. Satu agen bisa menangani arahan visual, pelaksanaan teknis dan penilaian mutu secara berurutan. Instalasi 1.0.0 disimpan lebih dahulu di Git lokal pada 145a426. Pengguna menyetujui /train-aurs sebagai operasi terpisah. Semua kegiatan berfokus pada gambar.
 
 ## Struktur workspace
 
 ```text
 F:\vfx-skils-aurs
-├── .agents/skills/vfx-artist/
+├── skills/vfx-artist/
 │   ├── SKILL.md
 │   └── agents/openai.yaml
 ├── AGENTS.md · README.md · REPORT.md · CHANGELOG.md
@@ -36,7 +36,7 @@ F:\vfx-skils-aurs
 
 Saat produksi pertama dijalankan dengan slug, alat membuat `production/projects/<slug>/v001/` dengan lembar proyek serta folder source, assets, cache, previews, renders, passes dan review. Percobaan berikutnya mendapat versi baru. Git mengecualikan bahan asli dan hasil media berukuran besar. Simpan arsip media terpisah bila pindah mesin. Tidak ada unggahan atau instalasi software.
 
-## Cakupan /train
+## Cakupan /train-aurs
 
 | Pemeriksaan | Hasil |
 |---|---|
@@ -93,8 +93,8 @@ Untuk mengulang, jalankan Blender dari root dengan `-b --factory-startup --pytho
 Buka percakapan baru di workspace ini. Awalan skill menghindari benturan dengan menu perintah klien. Dua rute ini diterjemahkan oleh instruksi agen. Tidak ada modifikasi global Codex.
 
 ```text
-$vfx-artist /train Pelajari video baru di vfx-ref, fokus pada ritme dan jejak.
-$vfx-artist /create Create a Sakura Cosmic Energy Explosion VFX. Design an original visual identity, produce a compositing-ready asset, inspect the render, and refine it to the quality standard.
+$vfx-artist /train-aurs Pelajari video baru di vfx-ref, fokus pada ritme dan jejak.
+$vfx-artist /create-aurs Create a Sakura Cosmic Energy Explosion VFX. Design an original visual identity, produce a compositing-ready asset, inspect the render, and refine it to the quality standard.
 ```
 
 Panduan singkat tersedia di [README](README.md).

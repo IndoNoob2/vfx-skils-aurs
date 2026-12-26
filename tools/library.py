@@ -109,7 +109,7 @@ def index(write=False):
              "", "| ID | Sumber pertama | Status | Tag |", "|---|---|---|---|"]
     links = {}
     toc = ["# Peta pengetahuan VFX", "", version, "",
-           "Pilih berdasarkan tujuan dan gerak. Baca [perubahan](../CHANGELOG.md) terbaru. Cari dengan perintah /create atau search. Lihat [taksonomi](../reference-study/REFERENCE_TAXONOMY.md), [sumber](../reference-study/REFERENCE_INDEX.md), [perbandingan](../reference-study/CROSS_REFERENCE_INSIGHTS.md) atau [pengalaman](../production/LESSONS.md) jika relevan."]
+           "Pilih berdasarkan tujuan dan gerak. Baca [perubahan](../CHANGELOG.md) terbaru. Cari dengan perintah /create-aurs atau search. Lihat [taksonomi](../reference-study/REFERENCE_TAXONOMY.md), [sumber](../reference-study/REFERENCE_INDEX.md), [perbandingan](../reference-study/CROSS_REFERENCE_INSIGHTS.md) atau [pengalaman](../production/LESSONS.md) jika relevan."]
     for group,paths in (("Pengetahuan umum",modules),("Hasil belajar",learned)):
         toc+=["",f"## {group}",""]
         if not paths:

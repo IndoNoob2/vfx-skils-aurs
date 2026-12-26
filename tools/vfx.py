@@ -34,12 +34,12 @@ def main():
     commands = parser.add_subparsers(dest="command", required=True)
     for name in ["doctor","check","index"]:
         commands.add_parser(name)
-    train = commands.add_parser("/train",help="Inventaris dan deduplikasi. Lanjutkan dengan inspeksi visual oleh agen.")
+    train = commands.add_parser("/train-aurs",help="Inventaris dan deduplikasi. Lanjutkan dengan inspeksi visual oleh agen.")
     train.add_argument("targets",nargs="*",default=[lib.ROOT/"vfx-ref"])
-    for name in ["/create","search"]:
+    for name in ["/create-aurs","search"]:
         request = commands.add_parser(name,help="Temukan pengetahuan untuk brief")
         request.add_argument("brief", nargs="+")
-        if name=="/create":
+        if name=="/create-aurs":
             request.add_argument("--project",help="Buat folder versi dan lembar proyek")
     sheet = commands.add_parser("sheet",help="Sampel video atau still yang terdaftar")
     sheet.add_argument("ids",nargs="+")
@@ -90,9 +90,9 @@ def main():
         print("Lihat proof dan urutan pada kecepatan target. Mutu visual belum dinilai.")
     else:
         lib.index()
-        if args.command=="/train":
+        if args.command=="/train-aurs":
             lib.inventory(args.targets)
-        elif args.command in ("/create","search"):
+        elif args.command in ("/create-aurs","search"):
             lib.create(" ".join(args.brief),getattr(args,"project",None))
 
 

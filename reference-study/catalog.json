@@ -298,5 +298,28 @@
       "avg_frame_rate": "30/1",
       "nb_frames": "374"
     }
+  },
+  "REF-014": {
+    "paths": [
+      "vfx-ref/new-train-01.mp4"
+    ],
+    "sha256": "6ece56e352ec8af14953a50ca799d40b9d1695091511cb8ea456ecba36de2dde",
+    "bytes": 3135999,
+    "meta": {
+      "kind": "video",
+      "format_name": "mov,mp4,m4a,3gp,3g2,mj2",
+      "duration": "20.780998",
+      "codec_name": "hevc",
+      "width": 1080,
+      "height": 1920,
+      "pix_fmt": "yuv420p",
+      "color_range": "tv",
+      "color_space": "bt709",
+      "color_transfer": "bt709",
+      "color_primaries": "bt709",
+      "r_frame_rate": "30/1",
+      "avg_frame_rate": "30/1",
+      "nb_frames": "623"
+    }
   }
 }

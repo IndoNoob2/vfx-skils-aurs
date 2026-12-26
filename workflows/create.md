@@ -1,9 +1,9 @@
-# /create · Dari brief ke aset
+# /create-aurs · Dari brief ke aset
 
 ## Arah dan perencanaan
 
 1. Tetapkan fungsi efek, subjek atau titik kontak, mood, intensitas, gaya, skala, latar, framing, kamera, durasi, fps, dimensi, kebutuhan loop, warna, alpha, format master serta software penerima. Tanyakan hanya hal yang mengubah produksi secara material. Untuk elemen lepas tanpa spesifikasi, titik awal yang dapat diubah adalah kamera tetap, 1920×1080, 24 fps, 3 detik dan urutan RGBA transparan. Ikuti plate bila tersedia. Nyatakan asumsi.
-2. Untuk produksi jalankan `.\vfx.ps1 /create 'brief' --project slug`. Ini membuat versi berikutnya dan lembar kerja, tanpa render. Untuk simulasi hanya-baca gunakan `.\vfx.ps1 /create 'judul efek'` tanpa slug. Cari konsep dan kendala teknis secara terpisah. Ikuti saran pencarian integrasi, misalnya `.\vfx.ps1 search 'compositing render'`. Tinjau hasil lintas versi, kartu terkait dan status log eksperimen. Pilih hanya teknik yang mendukung konsep, cocok dengan alat dan memberi manfaat teruji. Jelaskan alasan menolak yang lain.
+2. Untuk produksi jalankan `.\vfx.ps1 /create-aurs 'brief' --project slug`. Ini membuat versi berikutnya dan lembar kerja, tanpa render. Untuk simulasi hanya-baca gunakan `.\vfx.ps1 /create-aurs 'judul efek'` tanpa slug. Cari konsep dan kendala teknis secara terpisah. Ikuti saran pencarian integrasi, misalnya `.\vfx.ps1 search 'compositing render'`. Tinjau hasil lintas versi, kartu terkait dan status log eksperimen. Pilih hanya teknik yang mendukung konsep, cocok dengan alat dan memberi manfaat teruji. Jelaskan alasan menolak yang lain.
 3. Rumuskan satu aksi utama dan dua konsep berbeda. Tentukan metafora visual, ukuran bentuk primer dan rongga, warna, bahan, susunan bidang, perilaku cahaya, serta ritme. Pecah waktu ke pose dalam satuan frame. Lakukan [uji kemiripan](originality.md).
 4. Pisahkan lapisan menurut fungsi. Tulis untuk tiap lapisan tujuan, asal, gaya, arah, onset, umur, kedalaman, hubungan occlusion, campuran, mask dan kontrol. Hilangkan lapisan bila versi tanpa lapisan itu sama terbaca. Pilih [jalur alat](tools.md), uji kemampuan tersulit dan rencanakan pass.
 

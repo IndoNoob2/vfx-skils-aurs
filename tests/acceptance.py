@@ -18,7 +18,10 @@ import media
 
 class Structure(unittest.TestCase):
     def test_structure_links_and_identity(self):
-        paths = [ROOT/d for d in (".agents/skills/vfx-artist/SKILL.md",".agents/skills/vfx-artist/agents/openai.yaml",
+        manifest = json.loads(lib.read(ROOT/".codex-plugin/plugin.json"))
+        self.assertEqual(manifest["name"], "vfx-artist-aurs")
+        self.assertTrue((ROOT/manifest["skills"]/"vfx-artist/SKILL.md").is_file())
+        paths = [ROOT/d for d in ("skills/vfx-artist/SKILL.md","skills/vfx-artist/agents/openai.yaml",
                  "AGENTS.md","README.md","workflows/train.md","workflows/create.md","templates/study.md",
                  "workflows/originality.md","workflows/quality.md","templates/project.md","tests/briefs.md",
                  "production/LESSONS.md","reference-study/HISTORY.md","tools/vfx.py","vfx.ps1")]
@@ -91,8 +94,8 @@ class Sandbox(unittest.TestCase):
         Image.new("RGB",(48,32),"navy").save(img)
         shutil.copyfile(img,self.ref/"b.png")
         before = media.digest(img)
-        self.assertIn("duplicate",self.cli("/train"))
-        self.cli("/train")
+        self.assertIn("duplicate",self.cli("/train-aurs"))
+        self.cli("/train-aurs")
         self.assertFalse((self.root/"production/projects").exists())
         self.assertEqual(len(json.loads(lib.read(self.study/"catalog.json"))),1)
         self.cli("sheet","REF-001")
@@ -110,18 +113,18 @@ class Sandbox(unittest.TestCase):
         self.cli("index")
         self.cli("check")
         prior = {p:media.digest(p) for d in [self.study,self.root/"knowledge"] for p in d.rglob("*") if p.is_file()}
-        self.assertIn("example.md",self.cli("/create","organic","--project","demo"))
-        self.cli("/create","organic","--project","demo")
+        self.assertIn("example.md",self.cli("/create-aurs","organic","--project","demo"))
+        self.cli("/create-aurs","organic","--project","demo")
         self.assertTrue((self.root/"production/projects/demo/v002/project.md").exists())
-        self.cli("/create","organic","--project","../vfx-ref",success=False)
+        self.cli("/create-aurs","organic","--project","../vfx-ref",success=False)
         self.assertEqual(prior,{p:media.digest(p) for p in prior})
         img.write_bytes(b"damaged")
-        self.cli("/train")
+        self.cli("/train-aurs")
         self.assertIn("error",json.loads(lib.read(self.study/"catalog.json"))["REF-002"])
         self.cli("sheet","REF-002",success=False)
 
     def test_png_gates(self):
-        self.cli("/create","particle","--project","test")
+        self.cli("/create-aurs","particle","--project","test")
         p = self.root/"production/projects/test/v001/renders"
         for i in (1,3,2):
             im = Image.new("RGBA",(64,48))

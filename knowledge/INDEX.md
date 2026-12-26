@@ -1,8 +1,8 @@
 # Peta pengetahuan VFX
 
-1.1.0 · 2026-12-25 · Studi visual pertama
+1.2.0 · 2026-12-26 · Ritme petir dan penutupan portal
 
-Pilih berdasarkan tujuan dan gerak. Baca [perubahan](../CHANGELOG.md) terbaru. Cari dengan perintah /create atau search. Lihat [taksonomi](../reference-study/REFERENCE_TAXONOMY.md), [sumber](../reference-study/REFERENCE_INDEX.md), [perbandingan](../reference-study/CROSS_REFERENCE_INSIGHTS.md) atau [pengalaman](../production/LESSONS.md) jika relevan.
+Pilih berdasarkan tujuan dan gerak. Baca [perubahan](../CHANGELOG.md) terbaru. Cari dengan perintah /create-aurs atau search. Lihat [taksonomi](../reference-study/REFERENCE_TAXONOMY.md), [sumber](../reference-study/REFERENCE_INDEX.md), [perbandingan](../reference-study/CROSS_REFERENCE_INSIGHTS.md) atau [pengalaman](../production/LESSONS.md) jika relevan.
 
 ## Pengetahuan umum
 
@@ -20,9 +20,11 @@ Pilih berdasarkan tujuan dan gerak. Baca [perubahan](../CHANGELOG.md) terbaru. C
 ## Hasil belajar
 
 - [Jalur tenaga dan respons sasaran](learned/anchor.md) · portal energy trail magic lightning motion · REF-003 REF-004 REF-009 REF-011 REF-013
+- [Menutup portal ke garis pembuka](learned/aperture.md) · portal motion dissipation visual cosmic · REF-014
+- [Jeda denyut petir menjelang pelepasan](learned/cadence.md) · lightning energy motion lighting · REF-014
 - [Perubahan bahan dan hierarki pecahan](learned/change.md) · transformation particle magic explosion material dissipation · REF-005 REF-010
 - [Penyempitan sebelum pelepasan](learned/compression.md) · cosmic magic explosion motion energy transformation · REF-002 REF-005 REF-010 REF-012
 - [Ruang gelap sebagai penanda bentuk](learned/contour.md) · visual cosmic lighting material fire energy · REF-001 REF-002 REF-006 REF-009 REF-013
-- [Kontras nilai saat kontak](learned/contrast.md) · compositing motion explosion energy lighting · REF-001 REF-004 REF-008 REF-010 REF-011
+- [Kontras nilai saat kontak](learned/contrast.md) · compositing motion explosion energy lighting · REF-001 REF-004 REF-008 REF-010 REF-011 REF-014
 - [Lintasan lintas bidang](learned/depth.md) · trail particle motion visual procedural · REF-007 REF-012
 - [Jejak dengan umur berbeda](learned/residue.md) · trail smoke dissipation particle motion fire · REF-003 REF-006 REF-007 REF-008 REF-009

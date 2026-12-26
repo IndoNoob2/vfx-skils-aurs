@@ -35,8 +35,9 @@ with subprocess.Popen([codex, "app-server", "--listen", "stdio://"], cwd=root,
         result = send("skills/list", {"cwds":[str(root)], "forceReload":True}, 2)
         matches = [s for group in result["data"] for s in group["skills"] if s["name"] == "vfx-artist"]
         print(json.dumps(matches, ensure_ascii=False, indent=2))
-        assert len(matches) == 1 and matches[0]["enabled"]
-        assert Path(matches[0]["path"]).samefile(root / ".agents/skills/vfx-artist/SKILL.md")
+        installed = [s for s in matches if s["enabled"] and
+                     (s.get("pluginId") or "").split("@")[0] == "vfx-artist-aurs"]
+        assert len(installed) == 1, "Install the local vfx-artist-aurs plugin before running this test."
     finally:
         timer.cancel()
         server.terminate()
